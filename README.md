@@ -1,29 +1,35 @@
 # 👋 Merhaba, Ben Aybars Göktuğ AYAN
 
 <div align="center">
-  <img src="https://img.shields.io/badge/AI%20Developer-Solid--ict-blue?style=for-the-badge" alt="AI Developer at Solid-ict"/>
+  <img src="https://img.shields.io/badge/AI%20Engineer-Kamu%20Sekt%C3%B6r%C3%BC-blue?style=for-the-badge" alt="AI Engineer - Kamu Sektörü"/>
   <img src="https://img.shields.io/badge/LLM-Specialist-green?style=for-the-badge" alt="LLM Specialist"/>
+  <img src="https://img.shields.io/badge/Voice%20AI-Agents-purple?style=for-the-badge" alt="Voice AI Agents"/>
   <img src="https://img.shields.io/badge/JavaScript-Expert-yellow?style=for-the-badge" alt="JavaScript Expert"/>
   <img src="https://img.shields.io/badge/Python-Expert-blue?style=for-the-badge" alt="Python Expert"/>
 </div>
 
 ## 🚀 Hakkımda
 
-Konya Teknik Üniversitesi Elektrik Elektronik Mühendisliği bölümünde öğrenciyim. Yazılım ve teknoloji alanında JavaScript ve Python'da uzmanlaşarak yapay zeka, derin öğrenme, blokzincir ve bilgisayarlı görü projelerinde çalışıyorum. Şu anda **Solid-ict**'de **AI Developer** olarak görev yapmaktayım.
+Konya Teknik Üniversitesi Elektrik Elektronik Mühendisliği mezunuyum ve yüksek lisansıma devam ediyorum. 18 yaşından beri yazılım sektöründeyim. Kariyerime blokzincir ekosisteminde başladım, bugün yapay zekâ ve büyük dil modelleri (LLM) üzerine çalışıyorum.
 
-## 💻 Çalıştığım Projeler
+Şu anda **kamu sektöründe** geliştirici olarak çalışıyorum. Kurum içinde, kendi sunucularında çalışan yerel yapay zekâ çözümleri geliştiriyorum. Aralık 2026'ya kadar **Solid-ict**'de **AI Engineer** olarak büyük kurumlar için Türkçe sesli çağrı merkezi asistanları (Virtual Voice Bridge) geliştirdim.
 
-- 🌐 [**web3ogren.com**](https://web3ogren.com) - Yapay zeka, yazılım ve blokzincir alanlarında ücretsiz Türkçe eğitim platformu (Aylık 100,000+ ziyaretçi)
-- 🤖 **AivisionTech** - Sağlık teknolojilerinde LLM tabanlı yapay zeka çözümleri (TÜBİTAK 1507 destekli)
-- 🔐 **KILT Protocol** - Polkadot ekosisteminde kimlik çözümleri
+## 💻 Projeler ve Deneyim
 
-## 🛠️ Teknolojiler & Araçlar
+- 🏛️ **Kamu Sektörü** (2026 – devam ediyor): Full-stack geliştirme, kurum içi yerel LLM ve RAG çözümleri
+- 🎙️ **Solid-ict, Virtual Voice Bridge** (– Aralık 2026): Türkçe sesli AI ajanları; prompt ve tool tasarımı, senaryo otomasyonu, test ve raporlama araçları
+- 🌐 [**web3ogren.com**](https://web3ogren.com): Yapay zekâ, yazılım ve blokzincir alanlarında ücretsiz Türkçe eğitim platformu (aylık 100.000+ ziyaretçi)
+- 🤖 **AivisionTech**: Sağlık teknolojilerinde LLM tabanlı çözümler (TÜBİTAK 1507 destekli)
+- 🔐 **KILT Protocol** (2021 – 2025): Polkadot ekosisteminde kimlik çözümleri, Developer Relations ve Telegram bot geliştirme
+
+## 🛠️ Teknolojiler ve Araçlar
 
 ```javascript
 const skills = {
-  languages: ['JavaScript', 'Python', 'Rust (öğreniyorum)'],
-  frameworks: ['Node.js', 'React', 'LangChain'],
-  ai: ['LLM', 'LlAma 3', 'OpenAI API', 'Derin Öğrenme'],
+  languages: ['JavaScript', 'TypeScript', 'Python'],
+  frameworks: ['Node.js', 'React', 'Next.js', 'LangChain'],
+  ai: ['LLM', 'RAG', 'AI Agents & Tool Calling', 'Prompt Engineering',
+       'Voice AI (STT / TTS)', 'OpenAI API', 'Qwen', 'Yerel / On-prem LLM'],
   blockchain: ['Web3', 'Polkadot', 'Algorand', 'Camino Network'],
   devOps: ['Docker', 'Kubernetes'],
   databases: ['MongoDB', 'PostgreSQL']
@@ -37,15 +43,15 @@ const skills = {
 - 📙 "Yarının İnşası (Sürdürülebilir Web3 Hedefleri)" (2024)
 - 📕 "Camino Network ile Turizm ve Web3" (2024)
 
-## 🌱 Şu Anda Öğreniyorum
+## 🌱 Şu Anda Odaklandıklarım
 
-- Rust programlama dili
-- Gelişmiş LLM mimarileri ve uygulamaları
+- Türkçe yerel dil modellerinin kamu işlerinde değerlendirilmesi
+- Küçük modellerle güvenilir AI ajanları
 
-## 👯 İşbirliği Yapmak İstiyorum
+## 👯 İş Birliği Yapmak İstiyorum
 
-- Açık kaynak yapay zeka projeleri
-- Blokzincir uygulamaları
+- Açık kaynak yapay zekâ projeleri
+- Türkçe dil modelleri ve değerlendirme setleri
 - Yenilikçi eğitim teknolojileri
 
 ## 📫 İletişim
@@ -55,10 +61,7 @@ const skills = {
     <img src="https://img.shields.io/badge/Email-aybarsayan%40gmail.com-red?style=flat-square&logo=gmail" alt="Email"/>
   </a>
   <a href="https://twitter.com/aybars_ayantr">
-    <img src="https://img.shields.io/badge/Twitter-%40aybars__ayan-blue?style=flat-square&logo=twitter" alt="Twitter"/>
-  </a>
-  <a href="tel:+905456612337">
-    <img src="https://img.shields.io/badge/Phone-%2B90%20545%20661%2023%2037-green?style=flat-square&logo=phone" alt="Phone"/>
+    <img src="https://img.shields.io/badge/Twitter-%40aybars__ayantr-blue?style=flat-square&logo=twitter" alt="Twitter"/>
   </a>
 </div>
 
