@@ -12,12 +12,13 @@
 
 Konya Teknik Üniversitesi Elektrik Elektronik Mühendisliği mezunuyum ve yüksek lisansıma devam ediyorum. 18 yaşından beri yazılım sektöründeyim. Kariyerime blokzincir ekosisteminde başladım, bugün yapay zekâ ve büyük dil modelleri (LLM) üzerine çalışıyorum.
 
-Şu anda **kamu sektöründe** geliştirici olarak çalışıyorum. Kurum içinde, kendi sunucularında çalışan yerel yapay zekâ çözümleri geliştiriyorum. Aralık 2026'ya kadar **Solid-ict**'de **AI Engineer** olarak büyük kurumlar için Türkçe sesli çağrı merkezi asistanları (Virtual Voice Bridge) geliştirdim.
+Şu anda **Solid-ict**'de **AI Engineer** olarak büyük kurumlar için Türkçe sesli çağrı merkezi asistanları (Virtual Voice Bridge) geliştiriyorum. Aynı zamanda **kamu sektöründe** geliştirici olarak çalışıyor, kurum içinde kendi sunucularında çalışan yerel yapay zekâ çözümleri üzerinde çalışıyorum.
 
 ## 💻 Projeler ve Deneyim
 
+- 🧪 [**BİLGE testleri**](https://github.com/aybarsayan/bilge-testleri) (Aralık 2026): TÜBİTAK'ın BİLGE modellerinin 12 testte bağımsız ve yeniden üretilebilir değerlendirmesi · [video](https://www.youtube.com/watch?v=Eq4Uchj-iC4)
 - 🏛️ **Kamu Sektörü** (2026 – devam ediyor): Full-stack geliştirme, kurum içi yerel LLM ve RAG çözümleri
-- 🎙️ **Solid-ict, Virtual Voice Bridge** (– Aralık 2026): Türkçe sesli AI ajanları; prompt ve tool tasarımı, senaryo otomasyonu, test ve raporlama araçları
+- 🎙️ **Solid-ict, Virtual Voice Bridge** (devam ediyor): Türkçe sesli AI ajanları; prompt ve tool tasarımı, senaryo otomasyonu, test ve raporlama araçları
 - 🌐 [**web3ogren.com**](https://web3ogren.com): Yapay zekâ, yazılım ve blokzincir alanlarında ücretsiz Türkçe eğitim platformu (aylık 100.000+ ziyaretçi)
 - 🤖 **AivisionTech**: Sağlık teknolojilerinde LLM tabanlı çözümler (TÜBİTAK 1507 destekli)
 - 🔐 **KILT Protocol** (2021 – 2025): Polkadot ekosisteminde kimlik çözümleri, Developer Relations ve Telegram bot geliştirme
